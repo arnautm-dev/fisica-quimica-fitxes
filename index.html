@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recull de fitxes, exercicis i solucionaris de Física i Química.">
+    <meta name="theme-color" content="#f6f7f9">
+    <title>Física i Química · Fitxes i solucionaris</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <nav class="topbar">
+        <a class="brand" href="index.html" aria-label="Física i Química, pàgina principal">
+            <span class="brand-mark">FQ</span>
+            <span>Física <span class="brand-and">i</span> Química</span>
+        </a>
+        <a class="topbar-note" href="#fitxes">Material d'estudi</a>
+    </nav>
+
+    <main class="home-main">
+        <section class="hero">
+            <div class="hero-copy">
+                <div class="eyebrow"><span class="eyebrow-dot"></span> RECURSOS D'APRENENTATGE</div>
+                <h1>Aprèn, practica<br><span>i comprova.</span></h1>
+                <p class="hero-description">Un espai per trobar les fitxes d'activitats de Física i Química i consultar-ne les solucions quan les necessitis.</p>
+                <a class="primary-button" href="#fitxes">Explora les fitxes <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="atom-core">FQ</div>
+                <span class="atom atom-one">H₂</span>
+                <span class="atom atom-two">Na</span>
+                <span class="atom atom-three">O₂</span>
+                <span class="atom atom-four">⚛</span>
+                <div class="art-caption">CIÈNCIA · CURIOSITAT · PRÀCTICA</div>
+            </div>
+        </section>
+
+        <section class="library-section" id="fitxes">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">BIBLIOTECA</div>
+                    <h2>Fitxes d'activitats</h2>
+                    <p class="section-description">Selecciona una fitxa per obrir el PDF o consultar-ne el solucionari.</p>
+                </div>
+                <span class="resource-count"><strong id="visible-count">2</strong> recursos</span>
+            </div>
+
+            <div class="toolbar">
+                <label class="search-box">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="search-input" type="search" placeholder="Cerca per tema o activitat..." autocomplete="off">
+                </label>
+                <select id="topic-filter" aria-label="Filtra per tema">
+                    <option value="all">Tots els temes</option>
+                    <option value="quimica">Química</option>
+                    <option value="fisica">Física</option>
+                    <option value="fisica">Matemàtiques</option>
+                </select>
+            </div>
+            <div class="resource-grid" id="resource-grid">
+                <article class="resource-card" data-topic="maths" data-search="conversio unitats factors lleis gasos 1">
+                    <div class="card-topline"><span class="subject-tag maths">MATEMÀTIQUES</span><span class="card-number">01</span></div>
+                    <div class="resource-icon maths-icon" aria-hidden="true">∑</div>
+                    <h3>Factors de conversió i lleis dels gasos</h3>
+                    <p class="card-detail">Activitats complementàries <span>·</span> Conversió i gasos</p>
+                    <div class="card-meta"><span>9 activitats</span><span class="meta-dot"></span><span>Unitat 1</span></div>
+                    <div class="card-actions">
+                        <a class="button-secondary" href="pdf/Pràctica factors de conversió i lleis dels gasos.pdf" target="_blank" rel="noopener">Obrir fitxa PDF <span aria-hidden="true">↗</span></a>
+                        <a class="button-primary" href="solucions/factors-conversio-gasos.html">Veure solucions <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+                <article class="resource-card" data-topic="quimica" data-search="reaccions quimiques ajust equacions estequiometria activitats 32 46">
+                    <div class="card-topline"><span class="subject-tag chemistry">QUÍMICA</span><span class="card-number">02</span></div>
+                    <div class="resource-icon chemistry-icon" aria-hidden="true">⚗</div>
+                    <h3>Reaccions químiques</h3>
+                    <p class="card-detail">Activitats 32–46 <span>·</span> Ajust d'equacions i estequiometria</p>
+                    <div class="card-meta"><span>15 activitats</span><span class="meta-dot"></span><span>Unitat 5</span></div>
+                    <div class="card-actions">
+                        <a class="button-secondary" href="pdf/Exercicis equacions químiques.pdf" target="_blank" rel="noopener">Obrir fitxa PDF <span aria-hidden="true">↗</span></a>
+                        <a class="button-primary" href="solucions/reaccions-quimiques-32-46.html">Veure solucions <span aria-hidden="true">→</span></a>
+                    </div>
+                </article>
+
+            
+            </div>
+            <p class="empty-state" id="empty-state" hidden>No s'han trobat fitxes amb aquesta cerca.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>Física i Química</span>
+        <span>Recursos creats amb l'ajut de la IA. Comprova les solucions.</span>
+    </footer>
+</body>
+</html>

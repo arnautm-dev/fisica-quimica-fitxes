@@ -1,0 +1,47 @@
+/* Estils del solucionari reutilitzant la identitat visual principal */
+.solution-shell { width: min(920px, calc(100% - 40px)); margin: 48px auto 70px; }
+.solution-shell main { width: 100%; margin: 0; }
+.solution-shell header { margin-bottom: 27px; }
+.solution-shell .eyebrow { font-size: 10px; }
+.solution-shell h1 { margin: 8px 0 12px; font-size: clamp(34px, 5vw, 48px); line-height: 1.12; letter-spacing: -2px; }
+.solution-shell .intro { max-width: 700px; margin: 0; color: var(--muted); }
+.solution-shell .note { margin: 22px 0; padding: 15px 18px; border: 1px solid #e4e8fb; border-radius: 12px; background: #f0f2ff; color: #59647a; font-size: 13px; }
+.solution-shell .note strong { color: var(--ink); }
+.solution-shell .toolbar { display: flex; align-items: center; gap: 10px; margin: 22px 0 15px; }
+.solution-shell .toolbar button { padding: 9px 13px; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); font: 600 12px "DM Sans"; cursor: pointer; }
+.solution-shell .toolbar button:hover { background: #f0f2ff; }
+.solution-shell .count { margin-left: auto; color: var(--muted); font-size: 11px; }
+.solution-shell section { display: grid; gap: 10px; }
+.solution-shell details { overflow: hidden; border: 1px solid var(--line); border-radius: 13px; background: white; }
+.solution-shell summary { display: flex; align-items: center; gap: 13px; padding: 15px 17px; list-style: none; cursor: pointer; font-weight: 700; font-size: 13px; }
+.solution-shell summary::-webkit-details-marker { display: none; }
+.solution-shell summary::after { margin-left: auto; color: #8a93a1; content: "＋"; font-size: 18px; font-weight: 400; }
+.solution-shell details[open] summary::after { content: "−"; }
+.solution-shell .num { flex: 0 0 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; background: #eef1ff; color: var(--accent); font-size: 12px; }
+.solution-shell .question { font-weight: 700; }
+.solution-shell .content { padding: 16px 20px 20px 66px; border-top: 1px solid #edf0f4; color: #505a68; font-size: 13px; }
+.solution-shell .equation { display: inline-block; margin: 6px 0 10px; padding: 9px 12px; border-radius: 8px; background: #f3f5f8; color: #27344a; font: 600 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+.solution-shell h3 { margin: 15px 0 4px; color: var(--ink); font-size: 13px; }
+.solution-shell p { margin: 7px 0; }
+.solution-shell ol { margin: 8px 0; padding-left: 20px; }
+.solution-shell li { margin: 6px 0; padding-left: 3px; }
+.solution-shell .result { margin-top: 12px; padding: 9px 12px; border-left: 3px solid var(--accent); background: #f0f2ff; color: #303d69; font-weight: 700; }
+.solution-shell .small { color: var(--muted); }
+.solution-shell main > footer { margin-top: 25px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
+.solution-footer { margin-top: 0; }
+@media (max-width: 600px) {
+    .solution-shell { width: calc(100% - 30px); margin: 30px auto 50px; }
+    .solution-shell .content { padding: 14px 15px; }
+    .solution-shell .count { width: 100%; margin: 2px 0 0; }
+    .solution-shell .toolbar { flex-wrap: wrap; }
+    .solution-shell summary { padding: 13px; }
+    .solution-shell .question { font-size: 12px; }
+}
+@media print {
+    body { background: white; }
+    .topbar, .solution-footer, .solution-shell .toolbar { display: none !important; }
+    .solution-shell { width: 100%; margin: 0; }
+    .solution-shell details { break-inside: avoid; }
+    .solution-shell details:not([open]) > .content { display: block; }
+    .solution-shell summary::after { display: none; }
+}
